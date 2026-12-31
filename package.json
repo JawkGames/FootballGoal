@@ -1,0 +1,13 @@
+{
+  "name": "footballgoal",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node tests/match.cjs",
+    "start": "python -m http.server 8080 --bind 127.0.0.1"
+  },
+  "devDependencies": {
+    "phaser": "4.3.0"
+  }
+}

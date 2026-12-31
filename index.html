@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#060c26" />
+    <title>Football Goal • Türkiye – Japonya</title>
+    <link rel="icon" type="image/webp" href="assets/logo.webp" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="stage">
+      <div id="pitch"></div>
+      <section id="home" class="page">
+        <img class="heroLogo" src="assets/logo.webp" alt="Football Goal" />
+        <div class="versus">
+          <span class="side turkey"><i class="flag tr"></i>TÜRKİYE</span><em>VS</em
+          ><span class="side japan">JAPONYA<i class="flag jp"></i></span>
+        </div>
+        <button id="start" class="primary" data-go="start" disabled>YÜKLENİYOR</button>
+        <div class="sub">
+          <button data-go="team"><i data-icon="kit"></i>KADRO</button
+          ><button data-go="help"><i data-icon="pad"></i>KONTROLLER</button>
+        </div>
+      </section>
+      <div id="tools">
+        <button class="square" id="sound" data-go="sound" aria-label="Sesi aç veya kapat"></button
+        ><button class="square" data-go="full" aria-label="Tam ekran"><i data-icon="full"></i></button>
+      </div>
+      <section id="matchUI" class="page" hidden>
+        <div id="scoreboard">
+          <div class="red"><i class="flag tr"></i>TUR</div>
+          <strong id="score">0 – 0</strong>
+          <div class="blue">JPN<i class="flag jp"></i></div>
+          <time id="timer">01:30</time>
+        </div>
+        <button id="pause" class="square" data-go="pause" aria-label="Duraklat">
+          <i data-icon="pause"></i>
+        </button>
+        <div id="energy">
+          <i data-icon="bolt"></i><span id="who"></span>
+          <div><b id="charge"></b></div>
+        </div>
+        <div id="toast"></div>
+        <div id="stickzone">
+          <div id="stick"><span id="nub"></span></div>
+        </div>
+        <div id="actions">
+          <button data-key="jump"><i data-icon="jump"></i>ZIPLA</button>
+          <button data-key="pass"><i data-icon="pass"></i><span>PAS</span></button>
+          <button data-key="shot"><i data-icon="shot"></i><span>ŞUT</span></button>
+        </div>
+      </section>
+      <section id="modal" class="page" hidden></section>
+      <section id="lineup" class="page" hidden>
+        <button class="square back" data-go="home" aria-label="Geri"><i data-icon="back"></i></button>
+        <div id="teams">
+          <button data-go="tr"><i class="flag tr"></i>TÜRKİYE</button
+          ><button data-go="jp"><i class="flag jp"></i>JAPONYA</button>
+        </div>
+        <div id="cards"></div>
+        <div id="selection"></div>
+      </section>
+      <div id="loadError" hidden>Oyun dosyaları yüklenemedi. Sayfayı yenileyerek tekrar dene.</div>
+    </main>
+    <script src="lib/phaser.min.js"></script>
+    <script src="js/match.js"></script>
+    <script src="js/field.js"></script>
+    <script src="js/game.js"></script>
+  </body>
+</html>
