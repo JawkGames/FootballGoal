@@ -443,6 +443,7 @@ const game = new Phaser.Game({
   width: W,
   height: 720,
   parent: "pitch",
+  loader: { imageLoadType: "HTMLImageElement" },
   backgroundColor: "#081231",
   scene: Stadium,
   banner: false,
